@@ -1,0 +1,700 @@
+{
+  "profile": {
+    "name": "Business Analysis & Product Ownership Professional",
+    "email": "abu.sara2004@gmail.com",
+    "createdDate": "2026-08-08",
+    "targetCompletion": "2027-08-08",
+    "totalHoursTarget": 850,
+    "pacePerWeek": "6-10 hours"
+  },
+  "domains": [
+    {
+      "id": "ba-fundamentals",
+      "name": "Business Analysis Fundamentals",
+      "description": "Core BA discipline: uncovering, documenting, and validating requirements",
+      "totalHours": "240-380",
+      "skills": [
+        {
+          "id": "ba-elicitation",
+          "name": "Requirements Elicitation",
+          "description": "Structured techniques to gather stakeholder needs",
+          "level": "Beginner",
+          "hours": "40-60",
+          "status": "todo",
+          "resources": ["IIBA Endorsed Course", "Coursera/Udemy", "Miro/FigJam"],
+          "startMonth": 1
+        },
+        {
+          "id": "ba-brd-frd",
+          "name": "BRD & FRD Writing",
+          "description": "Authoring Business and Functional Requirements Documents",
+          "level": "Beginner",
+          "hours": "50-70",
+          "status": "todo",
+          "resources": ["BRD Masterplate", "Alistair Cockburn book", "Confluence"],
+          "startMonth": 1,
+          "certification": "IIBA ECBA"
+        },
+        {
+          "id": "ba-gap-process",
+          "name": "Gap Analysis & Process Mapping (BPMN)",
+          "description": "Identifying state differences and documenting workflows",
+          "level": "Intermediate",
+          "hours": "60-80",
+          "status": "todo",
+          "resources": ["Visio", "Lucidchart", "Draw.io", "BPM Academy course"],
+          "startMonth": 2
+        },
+        {
+          "id": "ba-use-cases",
+          "name": "Use Cases & User Stories",
+          "description": "Documenting user interactions and system behavior",
+          "level": "Intermediate",
+          "hours": "40-60",
+          "status": "todo",
+          "resources": ["Mike Cohn book", "Jira", "Cucumber.io"],
+          "startMonth": 2
+        },
+        {
+          "id": "ba-rtm",
+          "name": "Requirements Traceability Matrix (RTM)",
+          "description": "Mapping requirements through design to deployment",
+          "level": "Intermediate",
+          "hours": "20-30",
+          "status": "todo",
+          "resources": ["ReqTrace", "Confluence", "ISO 29148"],
+          "startMonth": 3
+        },
+        {
+          "id": "ba-stakeholder",
+          "name": "Stakeholder Analysis & Management",
+          "description": "Mapping interests and managing stakeholder expectations",
+          "level": "Beginner",
+          "hours": "30-40",
+          "status": "todo",
+          "resources": ["RACI/RASCI matrices", "PMI", "Power/Interest grid"],
+          "startMonth": 1
+        }
+      ]
+    },
+    {
+      "id": "product-ownership",
+      "name": "Product Ownership & Strategy",
+      "description": "Owning product vision, roadmap, backlog, and metrics",
+      "totalHours": "240-355",
+      "skills": [
+        {
+          "id": "po-roadmap",
+          "name": "Product Roadmapping",
+          "description": "Multi-quarter roadmaps aligned to business strategy",
+          "level": "Intermediate",
+          "hours": "50-70",
+          "status": "todo",
+          "resources": ["Reforge", "Productboard", "Roadmunk", "Marty Cagan"],
+          "startMonth": 3
+        },
+        {
+          "id": "po-backlog",
+          "name": "Backlog Management & Prioritization",
+          "description": "Maintaining healthy, prioritized backlog with RICE/MoSCoW",
+          "level": "Intermediate",
+          "hours": "40-60",
+          "status": "todo",
+          "resources": ["Intercom RICE", "Jira", "Azure DevOps"],
+          "startMonth": 2
+        },
+        {
+          "id": "po-user-stories",
+          "name": "User Stories & Acceptance Criteria",
+          "description": "Writing clear, testable user stories with AC",
+          "level": "Intermediate",
+          "hours": "30-45",
+          "status": "todo",
+          "resources": ["Mike Cohn", "BDD/Gherkin", "Cucumber.io"],
+          "startMonth": 2
+        },
+        {
+          "id": "po-kpi-okr",
+          "name": "KPI & OKR Definition",
+          "description": "Defining metrics to measure product success",
+          "level": "Advanced",
+          "hours": "40-60",
+          "status": "todo",
+          "resources": ["John Doerr", "Google OKR", "Lattice", "15Five"],
+          "startMonth": 4
+        },
+        {
+          "id": "po-competitive",
+          "name": "Competitive Analysis & Market Research",
+          "description": "Understanding competitive landscape and market trends",
+          "level": "Intermediate",
+          "hours": "30-50",
+          "status": "todo",
+          "resources": ["Crunchbase", "G2", "Capterra", "Porter's Five Forces"],
+          "startMonth": 3
+        },
+        {
+          "id": "po-research",
+          "name": "User Research & Discovery",
+          "description": "Conducting interviews, surveys, usability testing",
+          "level": "Intermediate",
+          "hours": "50-70",
+          "status": "todo",
+          "resources": ["Rob Fitzpatrick", "UserTesting", "Maze", "Nielsen Norman"],
+          "startMonth": 4
+        }
+      ]
+    },
+    {
+      "id": "agile-delivery",
+      "name": "Agile Delivery & Team Leadership",
+      "description": "Running iterative cycles and leading high-performing teams",
+      "totalHours": "160-235",
+      "skills": [
+        {
+          "id": "agile-scrum",
+          "name": "Scrum Framework Mastery",
+          "description": "Deep understanding of Scrum roles, ceremonies, artifacts",
+          "level": "Beginner",
+          "hours": "30-40",
+          "status": "todo",
+          "resources": ["Scrum.org", "PSM I cert", "Trailhead"],
+          "startMonth": 1,
+          "certification": "PSM I"
+        },
+        {
+          "id": "agile-kanban",
+          "name": "Kanban & Flow-Based Delivery",
+          "description": "Implementing Kanban for continuous flow optimization",
+          "level": "Intermediate",
+          "hours": "25-40",
+          "status": "todo",
+          "resources": ["David Anderson book", "Pluralsight", "Jira Kanban"],
+          "startMonth": 3
+        },
+        {
+          "id": "agile-sprint-planning",
+          "name": "Sprint Planning & Execution",
+          "description": "Facilitating sprint planning and managing scope",
+          "level": "Beginner",
+          "hours": "20-30",
+          "status": "todo",
+          "resources": ["Scrum.org guides", "Jira", "Miro"],
+          "startMonth": 1
+        },
+        {
+          "id": "agile-grooming",
+          "name": "Backlog Grooming & Refinement",
+          "description": "Preparing backlog for upcoming sprints",
+          "level": "Beginner",
+          "hours": "15-25",
+          "status": "todo",
+          "resources": ["Scrum.org", "Jira workflows"],
+          "startMonth": 2
+        },
+        {
+          "id": "agile-review-retro",
+          "name": "Sprint Review & Retrospectives",
+          "description": "Conducting demos and blameless retrospectives",
+          "level": "Beginner",
+          "hours": "20-30",
+          "status": "todo",
+          "resources": ["Blameless post-mortems", "Miro retro templates"],
+          "startMonth": 2
+        },
+        {
+          "id": "agile-leadership",
+          "name": "Team Leadership & Conflict Resolution",
+          "description": "Building high-performing teams and resolving conflicts",
+          "level": "Advanced",
+          "hours": "50-70",
+          "status": "todo",
+          "resources": ["Patrick Lencioni", "LinkedIn Learning", "Crucial Conversations"],
+          "startMonth": 5
+        }
+      ]
+    },
+    {
+      "id": "salesforce",
+      "name": "Salesforce Expertise",
+      "description": "Configuring Salesforce for sales, marketing, and healthcare",
+      "totalHours": "330-470",
+      "skills": [
+        {
+          "id": "sfdc-crm",
+          "name": "Salesforce CRM Fundamentals",
+          "description": "Understanding Salesforce architecture and data model",
+          "level": "Beginner",
+          "hours": "30-40",
+          "status": "todo",
+          "resources": ["Trailhead", "Pluralsight", "Admin 201"],
+          "startMonth": 3,
+          "certification": "Salesforce Admin 201"
+        },
+        {
+          "id": "sfdc-marketing-cloud",
+          "name": "Salesforce Marketing Cloud",
+          "description": "Email campaigns, customer journeys, automation",
+          "level": "Intermediate",
+          "hours": "60-80",
+          "status": "todo",
+          "resources": ["SFMC Email Specialist", "Pluralsight", "SFMC sandbox"],
+          "startMonth": 4,
+          "certification": "Marketing Cloud Email Specialist"
+        },
+        {
+          "id": "sfdc-health-cloud",
+          "name": "Salesforce Health Cloud",
+          "description": "Patient engagement and care coordination in healthcare",
+          "level": "Advanced",
+          "hours": "70-100",
+          "status": "todo",
+          "resources": ["Health Cloud Cert", "Trailhead", "HIPAA compliance"],
+          "startMonth": 5,
+          "certification": "Health Cloud Consultant"
+        },
+        {
+          "id": "sfdc-journeys",
+          "name": "Customer Journeys & Automation",
+          "description": "Multi-step journeys with conditional logic",
+          "level": "Intermediate",
+          "hours": "50-70",
+          "status": "todo",
+          "resources": ["Journey Builder", "Marketing Cloud", "Coursera"],
+          "startMonth": 4
+        },
+        {
+          "id": "sfdc-campaigns",
+          "name": "Campaign Automation & Analytics",
+          "description": "Automated workflows, triggers, and performance metrics",
+          "level": "Intermediate",
+          "hours": "40-60",
+          "status": "todo",
+          "resources": ["Einstein Analytics", "Looker", "Tableau"],
+          "startMonth": 5
+        },
+        {
+          "id": "sfdc-config",
+          "name": "Salesforce Configuration & Customization",
+          "description": "Objects, fields, flows, workflows, advanced customization",
+          "level": "Advanced",
+          "hours": "80-120",
+          "status": "todo",
+          "resources": ["Flow builder", "Admin 220", "Apex basics"],
+          "startMonth": 5
+        }
+      ]
+    },
+    {
+      "id": "stakeholder-change",
+      "name": "Stakeholder & Change Management",
+      "description": "Engaging stakeholders, UAT, training, and driving adoption",
+      "totalHours": "270-385",
+      "skills": [
+        {
+          "id": "stake-facilitation",
+          "name": "Facilitation & Workshop Leadership",
+          "description": "Running effective workshops and collaborative sessions",
+          "level": "Beginner",
+          "hours": "30-45",
+          "status": "todo",
+          "resources": ["Facilitation guides", "LinkedIn Learning", "Miro/FigJam"],
+          "startMonth": 1
+        },
+        {
+          "id": "stake-uat",
+          "name": "User Acceptance Testing (UAT) Coordination",
+          "description": "Planning UAT, test cases, defect triage, sign-off",
+          "level": "Intermediate",
+          "hours": "50-70",
+          "status": "todo",
+          "resources": ["ISTQB", "Jira test management", "Azure Test Plans"],
+          "startMonth": 4
+        },
+        {
+          "id": "stake-training",
+          "name": "Training Program Design & Delivery",
+          "description": "Designing curricula and delivering training",
+          "level": "Intermediate",
+          "hours": "60-80",
+          "status": "todo",
+          "resources": ["IDOL/ATD", "Camtasia", "Adobe Captivate"],
+          "startMonth": 4
+        },
+        {
+          "id": "stake-adoption",
+          "name": "User Adoption & Change Management",
+          "description": "Driving adoption and addressing resistance",
+          "level": "Intermediate",
+          "hours": "50-70",
+          "status": "todo",
+          "resources": ["Prosci ADKAR", "Chip & Dan Heath", "LinkedIn Learning"],
+          "startMonth": 5,
+          "certification": "Prosci ADKAR"
+        },
+        {
+          "id": "stake-executive",
+          "name": "Executive Reporting & Storytelling",
+          "description": "Creating dashboards and communicating to leadership",
+          "level": "Advanced",
+          "hours": "40-60",
+          "status": "todo",
+          "resources": ["Cole Nussbaumer Knaflic", "Tableau", "Power BI"],
+          "startMonth": 6
+        },
+        {
+          "id": "stake-conflict",
+          "name": "Conflict Resolution & Negotiation",
+          "description": "Navigating conflicts with data-driven reasoning",
+          "level": "Advanced",
+          "hours": "40-60",
+          "status": "todo",
+          "resources": ["Fisher & Ury", "Crucial Conversations", "LinkedIn Learning"],
+          "startMonth": 6,
+          "certification": "Crucial Conversations"
+        }
+      ]
+    },
+    {
+      "id": "tools-platforms",
+      "name": "Tools & Platforms Mastery",
+      "description": "Enterprise software for collaboration and planning",
+      "totalHours": "180-280",
+      "skills": [
+        {
+          "id": "tool-jira",
+          "name": "Jira (Basics & Advanced)",
+          "description": "Project management, sprint boards, dashboards, JQL",
+          "level": "Intermediate",
+          "hours": "35-50",
+          "status": "todo",
+          "resources": ["Atlassian docs", "JQL", "Portfolio planning"]
+        },
+        {
+          "id": "tool-confluence",
+          "name": "Confluence (Basics & Advanced)",
+          "description": "Documentation, macros, database templates",
+          "level": "Intermediate",
+          "hours": "35-50",
+          "status": "todo",
+          "resources": ["Atlassian docs", "Advanced macros"]
+        },
+        {
+          "id": "tool-visio",
+          "name": "Microsoft Visio",
+          "description": "Process mapping and diagramming",
+          "level": "Intermediate",
+          "hours": "25-40",
+          "status": "todo",
+          "resources": ["Microsoft Learn", "BPMN stencils"]
+        },
+        {
+          "id": "tool-drawio",
+          "name": "Draw.io / Lucidchart",
+          "description": "Lightweight diagramming and collaboration",
+          "level": "Beginner",
+          "hours": "15-25",
+          "status": "todo",
+          "resources": ["Online tutorials", "Collaborative editing"]
+        },
+        {
+          "id": "tool-office",
+          "name": "Microsoft Office (Word, Excel, PowerPoint)",
+          "description": "Advanced templates, macros, collaborative features",
+          "level": "Intermediate",
+          "hours": "25-40",
+          "status": "todo",
+          "resources": ["Microsoft Learn", "Advanced features"]
+        },
+        {
+          "id": "tool-miro",
+          "name": "Miro & FigJam",
+          "description": "Collaborative workshopping and facilitation",
+          "level": "Beginner",
+          "hours": "20-35",
+          "status": "todo",
+          "resources": ["Miro templates", "FigJam features"]
+        },
+        {
+          "id": "tool-azure-devops",
+          "name": "Azure DevOps",
+          "description": "Enterprise work tracking and CI/CD pipelines",
+          "level": "Intermediate",
+          "hours": "25-40",
+          "status": "todo",
+          "resources": ["Microsoft Learn", "Work item tracking"]
+        }
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cert-ecba",
+      "name": "IIBA ECBA",
+      "fullName": "Entry Certificate in Business Analysis",
+      "provider": "International Institute of Business Analysis",
+      "priority": 1,
+      "hours": "40-60",
+      "targetMonth": 4,
+      "status": "not_started",
+      "skills": ["ba-elicitation", "ba-brd-frd", "ba-use-cases"]
+    },
+    {
+      "id": "cert-psm1",
+      "name": "PSM I",
+      "fullName": "Professional Scrum Master I",
+      "provider": "Scrum.org",
+      "priority": 1,
+      "hours": "30-40",
+      "targetMonth": 4,
+      "status": "not_started",
+      "skills": ["agile-scrum", "agile-sprint-planning"]
+    },
+    {
+      "id": "cert-cspo",
+      "name": "CSPO",
+      "fullName": "Certified Scrum Product Owner",
+      "provider": "Scrum Alliance",
+      "priority": 1,
+      "hours": "40-50",
+      "targetMonth": 7,
+      "status": "not_started",
+      "skills": ["po-roadmap", "po-backlog", "po-user-stories"]
+    },
+    {
+      "id": "cert-sfdc-admin",
+      "name": "Salesforce Admin 201",
+      "fullName": "Salesforce Certified Platform Administration",
+      "provider": "Salesforce",
+      "priority": 2,
+      "hours": "50-70",
+      "targetMonth": 8,
+      "status": "not_started",
+      "skills": ["sfdc-crm", "sfdc-config"]
+    },
+    {
+      "id": "cert-sfdc-marketing",
+      "name": "Marketing Cloud Email Specialist",
+      "fullName": "Salesforce Certified Marketing Cloud Email Specialist",
+      "provider": "Salesforce",
+      "priority": 2,
+      "hours": "60-80",
+      "targetMonth": 9,
+      "status": "not_started",
+      "skills": ["sfdc-marketing-cloud", "sfdc-journeys"]
+    },
+    {
+      "id": "cert-sfdc-health",
+      "name": "Health Cloud Consultant",
+      "fullName": "Salesforce Certified Health Cloud Consultant",
+      "provider": "Salesforce",
+      "priority": 2,
+      "hours": "70-100",
+      "targetMonth": 10,
+      "status": "not_started",
+      "skills": ["sfdc-health-cloud"]
+    },
+    {
+      "id": "cert-adkar",
+      "name": "Prosci ADKAR",
+      "fullName": "Certified Change Practitioner (ADKAR Model)",
+      "provider": "Prosci",
+      "priority": 3,
+      "hours": "40-60",
+      "targetMonth": 11,
+      "status": "not_started",
+      "skills": ["stake-adoption", "agile-leadership"]
+    },
+    {
+      "id": "cert-crucial",
+      "name": "Crucial Conversations",
+      "fullName": "Crucial Conversations for Accountability",
+      "provider": "VitalSmarts",
+      "priority": 3,
+      "hours": "30-40",
+      "targetMonth": 12,
+      "status": "not_started",
+      "skills": ["stake-conflict", "agile-leadership"]
+    }
+  ],
+  "timeline": [
+    {
+      "phase": 1,
+      "months": "1-2",
+      "title": "Foundation",
+      "focus": "Requirements fundamentals, Scrum mindset, tool fluency",
+      "skills": ["ba-elicitation", "ba-stakeholder", "agile-scrum", "stake-facilitation"],
+      "certStarting": ["cert-ecba", "cert-psm1"],
+      "projectsTarget": 3,
+      "estimatedHours": "100-120"
+    },
+    {
+      "phase": 2,
+      "months": "3-4",
+      "title": "Core Competencies",
+      "focus": "BRD/FRD, process mapping, user stories, product thinking",
+      "skills": ["ba-brd-frd", "ba-gap-process", "ba-use-cases", "po-roadmap", "po-backlog"],
+      "certCompleting": ["cert-ecba", "cert-psm1"],
+      "projectsTarget": 5,
+      "estimatedHours": "150-180"
+    },
+    {
+      "phase": 3,
+      "months": "5-6",
+      "title": "Product & Agile Leadership",
+      "focus": "Product ownership, backlog mastery, sprint leadership",
+      "skills": ["po-roadmap", "po-kpi-okr", "agile-kanban", "agile-sprint-planning"],
+      "certStarting": ["cert-cspo"],
+      "projectsTarget": 4,
+      "estimatedHours": "130-160"
+    },
+    {
+      "phase": 4,
+      "months": "7-8",
+      "title": "Salesforce Specialization",
+      "focus": "Marketing Cloud, customer journeys, automation",
+      "skills": ["sfdc-crm", "sfdc-marketing-cloud", "sfdc-journeys", "sfdc-campaigns"],
+      "certCompleting": ["cert-sfdc-admin", "cert-sfdc-marketing"],
+      "projectsTarget": 4,
+      "estimatedHours": "140-170"
+    },
+    {
+      "phase": 5,
+      "months": "9-10",
+      "title": "Stakeholder & Change Mastery",
+      "focus": "UAT coordination, training, change management",
+      "skills": ["stake-uat", "stake-training", "stake-adoption", "stake-facilitation"],
+      "certCompleting": ["cert-cspo", "cert-adkar"],
+      "projectsTarget": 3,
+      "estimatedHours": "140-160"
+    },
+    {
+      "phase": 6,
+      "months": "11-12",
+      "title": "Advanced Synthesis & Leadership",
+      "focus": "Executive leadership, end-to-end ownership",
+      "skills": ["po-research", "po-competitive", "stake-executive", "stake-conflict", "agile-leadership"],
+      "certCompleting": ["cert-crucial"],
+      "projectsTarget": 2,
+      "estimatedHours": "100-120"
+    }
+  ],
+  "quickWins": [
+    {
+      "task": "Conduct first structured stakeholder interview",
+      "hours": "4-6",
+      "priority": "high",
+      "skills": ["ba-elicitation", "stake-facilitation"]
+    },
+    {
+      "task": "Draft one-page Business Requirements summary",
+      "hours": "2-4",
+      "priority": "high",
+      "skills": ["ba-brd-frd"]
+    },
+    {
+      "task": "Create swimlane process map in Draw.io",
+      "hours": "3-4",
+      "priority": "high",
+      "skills": ["ba-gap-process"]
+    },
+    {
+      "task": "Write 5 user stories with acceptance criteria",
+      "hours": "2-3",
+      "priority": "high",
+      "skills": ["ba-use-cases", "po-user-stories"]
+    },
+    {
+      "task": "Build RACI matrix for cross-functional initiative",
+      "hours": "1-2",
+      "priority": "high",
+      "skills": ["ba-stakeholder", "stake-facilitation"]
+    },
+    {
+      "task": "Enroll in PSM I course (Module 1)",
+      "hours": "5-8",
+      "priority": "high",
+      "skills": ["agile-scrum"]
+    },
+    {
+      "task": "Set up Salesforce Developer Edition org",
+      "hours": "2-3",
+      "priority": "medium",
+      "skills": ["sfdc-crm"]
+    },
+    {
+      "task": "Join IIBA local chapter or online community",
+      "hours": "1",
+      "priority": "medium",
+      "skills": ["ba-fundamentals"]
+    }
+  ],
+  "resources": {
+    "courses": [
+      "IIBA ECBA",
+      "Scrum.org PSM I & PSM II",
+      "Scrum Alliance CSPO & CSM",
+      "Salesforce Admin 201/220",
+      "Salesforce Marketing Cloud Specialist",
+      "Reforge Product Strategy & Analytics",
+      "Coursera Agile & PM Specializations",
+      "Pluralsight Agile & Salesforce Tracks",
+      "LinkedIn Learning Leadership & Stakeholder",
+      "Prosci ADKAR",
+      "VitalSmarts Crucial Conversations"
+    ],
+    "books": [
+      "Inspired – Marty Cagan",
+      "Measure What Matters – John Doerr",
+      "User Stories Applied – Mike Cohn",
+      "Writing Effective Use Cases – Alistair Cockburn",
+      "The Mom Test – Rob Fitzpatrick",
+      "Storytelling with Data – Cole Nussbaumer Knaflic",
+      "The Five Dysfunctions of a Team – Patrick Lencioni",
+      "Getting to Yes – Fisher & Ury",
+      "Switch – Chip & Dan Heath",
+      "Kanban – David Anderson"
+    ],
+    "tools": [
+      "Jira, Azure DevOps",
+      "Confluence, Notion",
+      "Visio, Draw.io, Lucidchart",
+      "Miro, FigJam",
+      "Salesforce Trailhead, SFMC",
+      "Tableau, Power BI, Looker",
+      "Camtasia, Adobe Captivate"
+    ],
+    "communities": [
+      "IIBA Local Chapters",
+      "Scrum.org Forums",
+      "Product School / ProductTank",
+      "Brazen BA Podcast",
+      "Reforge Cohorts",
+      "Salesforce Dev Communities",
+      "LinkedIn BA/PM Groups"
+    ]
+  },
+  "successMetrics": {
+    "month2": {
+      "certifications": ["cert-ecba", "cert-psm1"],
+      "documentsWritten": 2,
+      "processMapsCreated": 1,
+      "hoursLogged": "150+"
+    },
+    "month6": {
+      "certifications": ["cert-ecba", "cert-psm1", "cert-cspo"],
+      "roadmapsDelivered": 2,
+      "customerJourneysDesigned": 3,
+      "uatExperienceGained": true,
+      "hoursLogged": "400+"
+    },
+    "month12": {
+      "certifications": 8,
+      "projectsCompleted": "15+",
+      "endToEndOwnershipCycles": "1-2",
+      "teamsMentored": "2-3",
+      "hoursLogged": "850+",
+      "caseStudiesReady": "3-5"
+    }
+  }
+}
