@@ -1,0 +1,8 @@
+{
+  "plugins": {
+    "chatcut": {
+      "type": "editor",
+      "enabled": true
+    }
+  }
+}
