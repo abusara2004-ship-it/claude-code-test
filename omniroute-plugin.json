@@ -1,0 +1,42 @@
+{
+  "id": "omniroute-plugin",
+  "name": "OmniRoute",
+  "version": "1.0.0",
+  "description": "Connects Claude Code to 200+ free AI providers. Automatically switches providers when usage limits are reached.",
+  "author": "OmniRoute",
+  "homepage": "https://omniroute.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/omniroute/claude-plugin"
+  },
+  "config": {
+    "baseUrl": {
+      "type": "string",
+      "default": "http://localhost:20128/v1",
+      "description": "OmniRoute API base URL",
+      "required": true
+    },
+    "apiKey": {
+      "type": "string",
+      "description": "API Key from OmniRoute Dashboard → Endpoints",
+      "required": true,
+      "secret": true
+    },
+    "model": {
+      "type": "string",
+      "default": "auto",
+      "description": "Model selection strategy (auto selects best available)",
+      "enum": ["auto", "gpt-4", "claude-3-opus", "gemini-pro"],
+      "required": false
+    }
+  },
+  "features": [
+    "Multi-provider routing",
+    "Automatic failover",
+    "Usage limit handling",
+    "Real-time provider switching"
+  ],
+  "permissions": [
+    "network:api-calls"
+  ]
+}

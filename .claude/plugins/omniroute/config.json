@@ -1,0 +1,5 @@
+{
+  "baseUrl": "http://localhost:20128/v1",
+  "apiKey": "test-api-key-abc123xyz",
+  "model": "auto"
+}
